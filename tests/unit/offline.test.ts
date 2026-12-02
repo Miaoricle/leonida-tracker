@@ -11,7 +11,7 @@ describe('offline tile download', () => {
     expect(new Set(urls).size).toBe(urls.length);
     expect(urls[0]).toMatch(/^\/b\/tiles\/0\/0,\d+,\d+\.jpg$/);
     expect(urls.every((u) => fs.existsSync(`public${u.replace('/b/', '/')}`))).toBe(true);
-  });
+  }, 60_000); // checks thousands of files: slow on Windows (antivirus)
   it('estimates size per zoom ceiling', () => {
     const z4 = estimate(idx, 4), z6 = estimate(idx, 6);
     expect(z4.count).toBeLessThan(z6.count);
