@@ -88,6 +88,7 @@ export const CATEGORY_ICONS: Record<string, string> = {
   'waink-noflusher': 'format_paint',
   strangers: 'person_search',
   'wyman-car': 'directions_car',
+  'parking-garage': 'local_parking',
   // Style
   clothing: 'checkroom',
   'clothing-sportswear': 'sprint',
