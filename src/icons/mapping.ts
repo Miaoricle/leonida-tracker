@@ -89,6 +89,8 @@ export const CATEGORY_ICONS: Record<string, string> = {
   strangers: 'person_search',
   'wyman-car': 'directions_car',
   'parking-garage': 'local_parking',
+  'vice-city-portal': 'door_open',
+  doubloon: 'toll',
   // Style
   clothing: 'checkroom',
   'clothing-sportswear': 'sprint',
