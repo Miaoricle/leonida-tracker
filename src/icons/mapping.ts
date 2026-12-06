@@ -74,6 +74,7 @@ export const CATEGORY_ICONS: Record<string, string> = {
   'public-transport': 'train',
   'vehicle-rental': 'car_rental',
   'vehicle-request': 'assignment',
+  'car-dealership': 'car_tag',
   'vehicle-spawn': 'local_taxi',
   'vehicle-dealer': 'sell',
   // Weapons
